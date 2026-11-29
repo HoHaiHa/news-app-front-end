@@ -2,9 +2,10 @@ import { useEffect } from 'react';
 
 export default function Seo({ title, description, image, canonical, type = 'website', noindex = false, jsonLd, defaultTitle, defaultDescription, defaultImage }) {
   useEffect(() => {
-    const normalizedTitle = (title || '').replace(/\s[-|]\sVnExpress\s*$/i, '');
-    const fullTitle = normalizedTitle ? `${normalizedTitle} | Newsora` : ((defaultTitle || '').replace(/VnExpress/gi, 'Newsora') || 'Newsora - Tin tức Việt Nam và thế giới');
-    const metaDescription = description || defaultDescription || 'Tin tức mới nhất, chính xác và đa chiều.';
+    const normalizedTitle = (title || '').replace(/\s[-|]\s(?:VnExpress|Newsora)\s*$/i, '');
+    const fullTitle = normalizedTitle ? `${normalizedTitle} | Newsora` : ((defaultTitle || '').replace(/VnExpress/gi, 'Newsora') || (/^\/us(?:\/|$)/i.test(window.location.pathname) ? 'Newsora — News and perspectives' : 'Newsora — Tin tức và góc nhìn đa chiều'));
+    const english = /^\/us(?:\/|$)/i.test(window.location.pathname);
+    const metaDescription = description || defaultDescription || (english ? 'The latest news and perspectives, clearly reported.' : 'Tin tức mới nhất và góc nhìn đa chiều, được trình bày rõ ràng.');
     const canonicalUrl = canonical || `${window.location.origin}${window.location.pathname}`;
     document.title = fullTitle;
     const setMeta = (selector, attr, value, create) => {

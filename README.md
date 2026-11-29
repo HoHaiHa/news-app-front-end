@@ -65,6 +65,10 @@ The API base URL defaults to http://localhost:8080/api. Set REACT_APP_API_URL in
 | Videos | /video and /video/{slug} |
 | Podcasts | /podcast and /podcast/{slug} |
 | MyVNE preferences | /myvne |
+| About Us | /ve-chung-toi and /us/about-us |
+| Privacy Policy | /chinh-sach-bao-mat and /us/privacy-policy |
+| Terms of Service | /dieu-khoan-su-dung and /us/terms-of-service |
+| Contact Us | /lien-he and /us/contact-us |
 
 ### CMS
 
@@ -81,6 +85,10 @@ The API base URL defaults to http://localhost:8080/api. Set REACT_APP_API_URL in
 | Site settings and SEO | /admin/settings |
 | User management | /admin/users |
 | Audit history | /admin/audit |
+
+## Public information pages
+
+The About Us, Privacy Policy, Terms of Service, and Contact Us pages share the public site header and footer and are available in Vietnamese and English. The public contact inbox defaults to newsora.dn@gmail.com. Set REACT_APP_PUBLIC_CONTACT_EMAIL in .env.local to override it.
 
 ## Backend connection
 
