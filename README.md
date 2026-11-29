@@ -128,3 +128,9 @@ src/
 ## API documentation on GitHub
 
 The backend repository includes a static [OpenAPI 3.1 specification](https://github.com/HoHaiHa/news-app-back-end/blob/main/openapi.json), viewable on GitHub without running the API. This file is the committed API contract; see the backend README for local Swagger UI instructions.
+## API reference
+
+- Interactive Swagger UI on GitHub Pages: https://hohaiha.github.io/news-app-back-end/
+- Static OpenAPI 3.1 file on GitHub: https://github.com/HoHaiHa/news-app-back-end/blob/main/openapi.json
+
+The hosted viewer reads the committed specification and does not require a running API server.
