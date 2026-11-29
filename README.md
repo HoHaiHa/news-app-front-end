@@ -124,3 +124,7 @@ src/
 - API docs (local): http://localhost:8080/swagger-ui.html
 - OpenAPI JSON (local): http://localhost:8080/v3/api-docs
 - Backend source: https://github.com/HoHaiHa/news-app-back-end
+
+## API documentation on GitHub
+
+The backend repository includes a static [OpenAPI 3.1 specification](https://github.com/HoHaiHa/news-app-back-end/blob/main/openapi.json), viewable on GitHub without running the API. This file is the committed API contract; see the backend README for local Swagger UI instructions.
